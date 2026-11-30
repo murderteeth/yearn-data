@@ -2,6 +2,33 @@
   "source": "yearn-tvl-service/packages/shared/src/strategy-overlaps.ts",
   "targets": [
     {
+      "sourceVaultAddress": "0xBe53A109B494E5c9f97b9Cd39Fe969BE68BF6204",
+      "strategyAddress": "0xcb1Eb72F2a27E9EAD2e2Fb3F0AAC7E4Ee39F2EeB",
+      "targetVaultAddress": "0x182863131F9a4630fF9E27830d945B1413e347E8",
+      "label": "USDC-1 USDC to yvUSDS-1 Depositor",
+      "chainId": 1,
+      "verifiedAtBlock": 26495642,
+      "verification": "Added by the Ethereum V3 timelock at block 26484571. Depositor held yvUSDS-1 shares at UTC closes 26488468 and 26495642."
+    },
+    {
+      "sourceVaultAddress": "0x696d02Db93291651ED510704c9b286841d506987",
+      "strategyAddress": "0x31c92Fe1DEF31e0a280f5a1BB7b30b4BB4B072A0",
+      "targetVaultAddress": "0x182863131F9a4630fF9E27830d945B1413e347E8",
+      "label": "yvUSD USDC to yvUSDS-1 Depositor",
+      "chainId": 1,
+      "verifiedAtBlock": 26495642,
+      "verification": "Added by the Ethereum V3 timelock at block 26484571. Depositor held yvUSDS-1 shares at UTC closes 26488468 and 26495642."
+    },
+    {
+      "sourceVaultAddress": "0x863687e4e9751b57f38b4b0eba04744c72d0f7b8",
+      "strategyAddress": "0x3bf60b6Cd2a0d5543Fbb680a287E204B49B3544b",
+      "targetVaultAddress": "0x182863131F9a4630fF9E27830d945B1413e347E8",
+      "label": "Flex USDC USDC to yvUSDS-1 Depositor",
+      "chainId": 1,
+      "verifiedAtBlock": 26495642,
+      "verification": "Added by the Ethereum V3 timelock at block 26484571. Depositor held yvUSDS-1 shares at UTC closes 26488468 and 26495642."
+    },
+    {
       "strategyAddress": "0x39c0aEc5738ED939876245224aFc7E09C8480a52",
       "targetVaultAddress": "0x182863131F9a4630fF9E27830d945B1413e347E8",
       "label": "unknown \u2192 USDS-1 yVault",
